@@ -285,6 +285,78 @@
         "Tsubame Club": "/proxy/api/imgchest/chapter/ryd5lpapa4k"
       }
     },
+    "96": {
+      "title": "Homecoming, continued",
+      "volume": "11",
+      "last_updated": "1798196187",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/g739kjwwo7r"
+      }
+    },
+    "97": {
+      "title": "Third Term",
+      "volume": "11",
+      "last_updated": "1798196302",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/b4z96kjjl7j"
+      }
+    },
+    "98": {
+      "title": "Spring is Coming",
+      "volume": "11",
+      "last_updated": "1798196353",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/846argkk27x"
+      }
+    },
+    "99": {
+      "title": "The Two at the Fishing Pond",
+      "volume": "11",
+      "last_updated": "1798196425",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/e4gdvrx2k4j"
+      }
+    },
+    "100": {
+      "title": "Natsumi-chan Becomes an Assistant",
+      "volume": "11",
+      "last_updated": "1798196498",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/gyvdzewvky8"
+      }
+    },
+    "101": {
+      "title": "Journal",
+      "volume": "11",
+      "last_updated": "1798196910",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/e4gdvrxek4j"
+      }
+    },
+    "102": {
+      "title": "Spring in Full Bloom",
+      "volume": "11",
+      "last_updated": "1798196990",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/249zxjgv8yn"
+      }
+    },
+    "103": {
+      "title": "Thank You",
+      "volume": "11",
+      "last_updated": "1798197144",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/l7lxzmrg37x"
+      }
+    },
+    "104": {
+      "title": "Natsumi and Hiroto",
+      "volume": "11",
+      "last_updated": "1798197213",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/j7mmz2kwa7d"
+      }
+    },
     "74.5": {
       "title": "Natsumi's Plan to Live Alone",
       "volume": "8",
@@ -299,6 +371,14 @@
       "last_updated": "1791831054",
       "groups": {
         "Tsubame Club": "/proxy/api/imgchest/chapter/ne7ba883n45"
+      }
+    },
+    "95.5": {
+      "title": "Hideki's first meeting with Hiroto in a while",
+      "volume": "11",
+      "last_updated": "1798195942",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/e4gdvrxrq4j"
       }
     }
   }
